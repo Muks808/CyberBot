@@ -145,7 +145,7 @@ namespace CybersecurityBot
                 }
             }
 
-            // Simple single responses
+            // Simple single responses.
             foreach (var key in simpleResponses.Keys)
             {
                 if (lower.Contains(key))
